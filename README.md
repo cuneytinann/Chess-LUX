@@ -98,7 +98,7 @@ The page shows the following:
 - **Clocks.** Each clock is read from `performance.now()` and settled before every action, claims and resignation included. It turns red in its last 30 seconds.
 - **Captured material.** Beside each clock: the pieces that side has captured, and the material balance.
 - **Board highlights.** Legal targets of the selected piece, the last move, and a king in check.
-- **Draw light.** ½ lights up green when a 50-move or threefold claim is available, or the opponent has offered a draw.
+- **Draw light.** ½ lights up yellow when a 50-move or threefold claim is available, or the opponent has offered a draw.
 - **Status line.** The halfmove count (`M`) and how many times the current position has occurred (`R`).
 - **Promotion.** A choice of queen, rook, bishop or knight.
 
@@ -320,7 +320,7 @@ Sayfada şunlar görünür:
 - **Saatler.** Her saat `performance.now()` ile okunur ve talep ile terk dahil her eylemden önce kapatılır. Son 30 saniyesinde kırmızıya döner.
 - **Alınan taşlar.** Her saatin yanında o tarafın aldığı taşlar ve malzeme farkı.
 - **Tahta vurguları.** Seçilen taşın gidebileceği kareler, son hamle ve şah altındaki şah.
-- **Beraberlik ışığı.** 50 hamle ya da üçlü tekrar talebi mümkün olduğunda veya rakip beraberlik teklif ettiğinde ½ yeşil yanar.
+- **Beraberlik ışığı.** 50 hamle ya da üçlü tekrar talebi mümkün olduğunda veya rakip beraberlik teklif ettiğinde ½ sarı yanar.
 - **Durum satırı.** Yarım hamle sayacı (`M`) ve mevcut pozisyonun kaçıncı kez geldiği (`R`).
 - **Terfi.** Vezir, kale, fil ya da at seçimi.
 
